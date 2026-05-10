@@ -1,0 +1,10 @@
+services:
+  postgres-auth:
+    image: docker.io/library/postgres:latest
+    container_name: postgres-auth
+    ports:
+      - "5433:5432"
+    environment:
+      - 'POSTGRES_DB=iwarehouse_auth'
+      - 'POSTGRES_USER=postgres'
+      - 'POSTGRES_PASSWORD=postgres'
